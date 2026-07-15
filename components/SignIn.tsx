@@ -180,12 +180,12 @@ export default function AuthPage() {
                         Remember Me
                       </label>
                     </div>
-                    <a
+                    {/* <a
                       href="#"
                       className="text-sm text-blue-500 hover:underline"
                     >
                       Forgot Password?
-                    </a>
+                    </a> */}
                   </div>
                   <Button
                     type="submit"
