@@ -17,9 +17,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Aquarium Shop in Bangladesh - Fish Me",
+  title: "Sign Pro Ltd. | Premium Signage Solutions in Bangladesh",
   description:
-    "Fish me is a online aquarium shop in Dhaka, Bangladesh. Here you'll get everything related to aquarium fish, aquarium maintenance and setup.",
+    "Sign Pro Ltd. provides premium LED signs, lighting signs, custom business signs, branding banners, acrylic signs, channel letters, and indoor & outdoor signage solutions across Bangladesh.",
 };
 
 export default function RootLayout({
