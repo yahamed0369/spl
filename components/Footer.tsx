@@ -32,11 +32,11 @@ const Footer = () => {
               </div>
             </div>
             <p className="text-sm text-gray-600 leading-relaxed">
-  We create premium signage that captures attention and strengthens your brand.
-  From illuminated signs and channel letters to custom banners and corporate
-  branding, Sign Pro Ltd. provides complete signage solutions tailored to your
-  business.
-</p>
+              We create premium signage that captures attention and strengthens
+              your brand. From illuminated signs and channel letters to custom
+              banners and corporate branding, Sign Pro Ltd. provides complete
+              signage solutions tailored to your business.
+            </p>
           </div>
 
           {/* Helpful Links */}
@@ -117,28 +117,28 @@ const Footer = () => {
             {/* // add social media icons here if needed */}
             <div className="flex gap-4">
               <Link
-                href="https://www.facebook.com/Fish.me.Aqua"
+                href="https://www.facebook.com/signproltd"
                 target="_blank"
                 className="text-gray-600 hover:text-blue-600"
               >
                 <Facebook className="w-6 h-6" />
               </Link>
               <Link
-                href="https://www.instagram.com/fish.me.aqua/"
+                href="https://www.instagram.com/sign_pro_ltd"
                 target="_blank"
                 className="text-gray-600 hover:text-blue-600"
               >
                 <Instagram className="w-6 h-6" />
               </Link>
-              <Link
-                href="https://www.youtube.com/@FishMe"
+              {/* <Link
+                href="#"
                 target="_blank"
                 className="text-gray-600 hover:text-blue-600"
               >
                 <Youtube className="w-6 h-6" />
-              </Link>
+              </Link> */}
               <Link
-                href="https://bd.linkedin.com/in/fish-me-67369b227"
+                href="https://www.linkedin.com/in/sign-pro-ltd-ab7a263b3"
                 target="_blank"
                 className="text-gray-600 hover:text-blue-600"
               >
